@@ -13,4 +13,4 @@ With a strong foundation in **bioprocess engineering, molecular biology, and mic
 ### 🤝 Collaboration
 I am actively looking to collaborate with **bioengineering, bioprocess engineering, biotechnology, pharmaceutical, immunological, or bioinformatics teams**.
 
-💬 Feel free to reach out via GitHub Discussions!
+💬 Feel free to reach out via www.linkedin.com/in/wail-6278-30a431373!
